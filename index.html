@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>محاسبه شرایط وزن کاربر</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="rangeParent">
+        <span>وزن</span>
+        <input
+          id="inputWeight"
+          class="rangeInputItem"
+          type="range"
+          min="20"
+          max="200"
+          value="20"
+        />
+        <label id="lblWeight" for="inputWeight" style="direction: ltr"
+          >20</label
+        >
+      </div>
+      <div class="rangeParent">
+        <span>قد</span>
+        <input
+          id="inputHeight"
+          class="rangeInputItem"
+          type="range"
+          min="20"
+          max="250"
+          value="100"
+        />
+        <label id="lblHeight" for="inputHeight" style="direction: ltr"
+          >100</label
+        >
+      </div>
+      <div class="resultCounter">
+        <h2 id="resultNum" class="resultNum">نتیجه بدست آمده</h2>
+        <p id="resultTxt" class="resultTxt">شرایط کاربر</p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
